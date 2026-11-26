@@ -27,7 +27,7 @@
             <h3>Hello, It's Me</h3>
             <h1>Siddhika Mahadik</h1>
             <h3>And I'm a <span class="text-animate">Data Science Student</span></h3>
-            <p>Welcome to my personal portfolio! I am currently pursuing my <strong>B.Sc. in Data Science</strong> (Roll No: 09), focusing on analyzing data patterns, statistical modeling, and modern web technologies.</p>
+            <p>Welcome to my personal portfolio! I am currently pursuing my <strong>Data Science from dyp</strong> (Roll No: 09), focusing on analyzing data patterns, statistical modeling, and modern web technologies.</p>
             <div class="social-icons">
                 <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
                 <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
